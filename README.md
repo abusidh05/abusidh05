@@ -749,7 +749,7 @@ Trichy<br/><br/>
   <a href="https://github.com/abusidh05"><img src="https://img.shields.io/badge/GitHub-Follow-58A6FF?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=21262D" alt="GitHub" /></a>
   <!-- TODO-EMAIL: replace your.email@example.com with your real address -->
   <a href="mailto:abusidh05@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_Me-00D9FF?style=for-the-badge&logo=gmail&logoColor=F0F6FC&labelColor=21262D" alt="Email" /></a>
-  <a href="https://instagram.com/abusidh05"><img src="https://img.shields.io/badge/Instagram-Follow-BC8CFF?style=for-the-badge&logo=instagram&logoColor=F0F6FC&labelColor=21262D" alt="Instagram" /></a>
+  <a href="https://instagram.com/abusidh_05"><img src="https://img.shields.io/badge/Instagram-Follow-BC8CFF?style=for-the-badge&logo=instagram&logoColor=F0F6FC&labelColor=21262D" alt="Instagram" /></a>
 </p>
 
 <p align="center">
