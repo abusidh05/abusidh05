@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="ABUBAKKAR SIDHIK I - Cybersecurity, Networking, Cloud Computing">
+  <title>ABUBAKKAR SIDHIK I - Cybersecurity | Networking | Cloud Computing</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.6" stop-color="#111821"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#21262D" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="14" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1280" height="320" rx="14" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#30363D"/>
+
+  <!-- Network topology (right side) -->
+  <g stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M940 90 L1040 150 L1150 95"/>
+    <path d="M1040 150 L1010 240 L1120 235 L1150 95"/>
+    <path d="M1040 150 L1120 235"/>
+    <path d="M940 90 L1010 240"/>
+    <path d="M1150 95 L1215 175 L1120 235"/>
+  </g>
+  <g stroke="#00D9FF" stroke-width="1.5" stroke-dasharray="4 6" fill="none" opacity="0.8">
+    <path d="M940 90 L1040 150">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1040 150 L1120 235">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1150 95 L1215 175">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#0D1117" stroke-width="2">
+    <circle cx="940" cy="90" r="9" stroke="#58A6FF"/>
+    <circle cx="1150" cy="95" r="9" stroke="#58A6FF"/>
+    <circle cx="1010" cy="240" r="9" stroke="#58A6FF"/>
+    <circle cx="1120" cy="235" r="9" stroke="#58A6FF"/>
+    <circle cx="1215" cy="175" r="9" stroke="#BC8CFF"/>
+  </g>
+  <!-- Central secured node (shield) -->
+  <g transform="translate(1040 150)">
+    <circle r="28" fill="#0D1117" stroke="url(#accent)" stroke-width="2.5"/>
+    <circle r="36" fill="none" stroke="#00D9FF" stroke-opacity="0.35">
+      <animate attributeName="r" values="30;42;30" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -14 L11 -9 V0 C11 8 6 13 0 16 C-6 13 -11 8 -11 0 V-9 Z" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-5 1 L-1 5 L6 -3" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Accent bar -->
+  <rect x="72" y="76" width="56" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Text -->
+  <text x="72" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="2" fill="#F0F6FC">ABUBAKKAR SIDHIK I</text>
+  <text x="74" y="186" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="20" font-weight="600" letter-spacing="3" fill="url(#accent)">CYBERSECURITY  |  NETWORKING  |  CLOUD COMPUTING</text>
+  <text x="74" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8B949E">Building Secure Networks. Exploring Cybersecurity. Engineering Digital Solutions.</text>
+
+  <!-- Location chip -->
+  <g transform="translate(74 254)">
+    <rect width="196" height="30" rx="15" fill="#21262D" stroke="#30363D"/>
+    <circle cx="18" cy="15" r="4" fill="#3FB950"/>
+    <text x="32" y="20" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#F0F6FC">Chennai, India</text>
+  </g>
+  <g transform="translate(282 254)">
+    <rect width="252" height="30" rx="15" fill="#21262D" stroke="#30363D"/>
+    <text x="16" y="20" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#BC8CFF">M.Sc CS · Cybersecurity</text>
+  </g>
+</svg>
